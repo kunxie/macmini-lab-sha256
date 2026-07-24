@@ -6,7 +6,7 @@
     "repository": "kunxie/job-info-collector",
     "repoURL": "https://github.com/kunxie/job-info-collector.git",
     "path": "deploy/overlays/macmini-lab",
-    "revision": "c3aafe5a76913b65f3059bc8e00f6d566b431840"
+    "revision": "5734751ea8325cad2a8b8c2d6b62e3d399ff2575"
   },
   "destination": {
     "server": "https://kubernetes.default.svc",
@@ -15,15 +15,15 @@
   "release": {
     "version": "2.0.0.dev0",
     "releaseKind": "development",
-    "sourceRevision": "c3aafe5a76913b65f3059bc8e00f6d566b431840",
-    "sourceCreatedAt": "2026-07-24T05:11:15Z",
+    "sourceRevision": "5734751ea8325cad2a8b8c2d6b62e3d399ff2575",
+    "sourceCreatedAt": "2026-07-24T16:31:23Z",
     "imageRepository": "ghcr.io/kunxie/job-info-collector",
-    "imageDigest": "sha256:34acf06cc2673eb54723d77ae37f29b7aa24611f979bf5e3b166645bb90dff3f",
-    "image": "ghcr.io/kunxie/job-info-collector@sha256:34acf06cc2673eb54723d77ae37f29b7aa24611f979bf5e3b166645bb90dff3f",
+    "imageDigest": "sha256:654d7d307cbaadf006d3275c054ea5a29f06d680ec57fdbecd98d133dbbc2681",
+    "image": "ghcr.io/kunxie/job-info-collector@sha256:654d7d307cbaadf006d3275c054ea5a29f06d680ec57fdbecd98d133dbbc2681",
     "platform": "linux/arm64",
-    "publicationRecordSha256": "82b53406f7379995a75b8cf8fa8ca294d18e4530f5acb8b4f3ff0978ef0c128c",
-    "publicationRun": "https://github.com/kunxie/job-info-collector/actions/runs/30068872897",
-    "ciRun": "https://github.com/kunxie/job-info-collector/actions/runs/30068757655"
+    "publicationRecordSha256": "b341e0f81667d0677ac467dd674eb3b82a175f6186cff76fe93ff84d9fc79195",
+    "publicationRun": "https://github.com/kunxie/job-info-collector/actions/runs/30109591234",
+    "ciRun": "https://github.com/kunxie/job-info-collector/actions/runs/30109399807"
   },
   "migration": {
     "version": "2.0.0.dev0",
